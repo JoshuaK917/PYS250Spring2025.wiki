@@ -170,3 +170,14 @@ By applying the theta0_deg = np.arange(15,90,15) we are essentially changing the
 Now, we can see each degree at which we fire the cannonball on the same graph. With this done we can now identify some similarities and differences about each curve below.
 
 # Conclusion
+## Summary Questions
+
+1. How does the range vary with the initial angle of the projectile?
+
+The range varies with the initial angle of the projectile at higher angles and lower angles. Specifically, at 45 degrees the range is maximized due to a balance of velocity in both x and y direction. For higher angles, >45, the projectile goes much higher but travels shorter (greater y position, smaller x position), and for lower angles, < 45, the projectile travels a shorter distance but instead at a shorter height (smaller y position, smaller x position).
+
+2. Compare the range values for with and without air resistance.
+
+With air resistance present, the range of the projectile is reduced. This is because air resistance acts in the opposite direction as the motion of the projectile. Additionally, with air resistance, the drag causes the projectile to slow down versus without where the projectile maintains its velocity in the x and y direction.
+
+Now that we have completed lab 4, we can reflect on what we did. We utilized the Euler method in order to model a system, in this case a 2D projectile with air resistance acting on it, and how that system changes with time. As a result, we noticed that air resistance plays a huge role in projectile motion as a whole. Finally, we displayed how changing the angle of which an object is fired under the act of air resistance and where air resistance would affect that projectile motion. 
