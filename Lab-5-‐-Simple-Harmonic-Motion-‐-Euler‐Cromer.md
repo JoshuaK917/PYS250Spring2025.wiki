@@ -17,7 +17,7 @@ Plot the energy of the Euler solution vs time.
 
 # Goals
 
-The goal of this lab is to replicate the motion of a simple harmonic oscillator by utilizes the Euler-cromer method. 
+The goal of this lab is to replicate the motion of a simple harmonic oscillator by utilizes the Euler method and the Euler-cromer method. Additionally, like every other lab now and later, we will continue to strengthen our coding skills and understanding of what each function takes in, what it does, and what it returns. 
 
 ## Visualize and Analyze the Data
 ```python
